@@ -5,3 +5,6 @@ An abstraction of a geometrical solid including points, lines, circles, and gene
 Convex shapes do not have intersecting edges. Concave shapes are not currently supported by Crash2D because of its use of the Separating Axis Theorem.
 
 ![Concave versus Convex Shapes](http://back2basic.phatcode.net/images/convex_poly.png)
+
+# Minimum Translation Vector
+When there is a collision between two shapes, this is the minimum distance that you would have to move one of the objects so that they are no longer colliding.
