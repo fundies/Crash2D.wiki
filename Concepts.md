@@ -7,4 +7,4 @@ Convex shapes do not have intersecting edges. Concave shapes are not currently s
 ![Concave versus Convex Shapes](http://back2basic.phatcode.net/images/convex_poly.png)
 
 # Minimum Translation Vector
-When there is a collision between two shapes, this is the minimum distance that you would have to move one of the objects so that they are no longer colliding.
+When there is a collision between two shapes, this is the minimum distance that you would have to move one of the objects so that they are no longer colliding. This should intuitively make sense why it is 0 when there is no collision, because if there is no collision you shouldn't have to move either of the shapes for them to no longer collide.
